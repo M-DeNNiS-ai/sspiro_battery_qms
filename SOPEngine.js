@@ -1,0 +1,1 @@
+export default function ReceiveBatteryScreen(){return <>Receive Battery</>}
